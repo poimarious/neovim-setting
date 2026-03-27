@@ -1,0 +1,20 @@
+{
+    "suggest.noselect": false,
+    "suggest.enablePreview": true,
+    "coc.preferences.formatOnSaveFiletypes": ["java", "cpp", "c"],
+    "java.format.enabled": true,
+    "clangd.format": true,
+
+    "java.errors.incompleteClasspath.severity": "ignore",
+    "java.trace.server": "off",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSe-25",
+            "path": "D:/lib/jdk-25.0.2/",
+            "default": true,
+        }
+    ]
+     
+}
+
+
